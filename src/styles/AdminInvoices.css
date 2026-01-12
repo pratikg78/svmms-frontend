@@ -1,0 +1,29 @@
+.admin-invoice-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.admin-invoice-card {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0,0,0,0.12);
+}
+
+.admin-invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-invoice-table th,
+.admin-invoice-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.paid { color: green; font-weight: bold; }
+.unpaid { color: orange; font-weight: bold; }

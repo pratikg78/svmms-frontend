@@ -1,0 +1,99 @@
+/* PAGE */
+.admin-requests-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.admin-requests-card {
+  max-width: 1100px;
+  margin: auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+.admin-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.admin-logo img {
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.admin-logo h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #000000;
+}
+
+/* HEADER */
+.admin-requests-card h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.admin-requests-card p {
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* TABLE */
+.admin-requests-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-requests-table th,
+.admin-requests-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  text-align: left;
+}
+
+.admin-requests-table th {
+  background-color: #f1f5f9;
+}
+
+/* DROPDOWN */
+.assign-select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+/* BUTTON */
+.assign-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* STATUS */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.pending {
+  background-color: #f59e0b;
+}
+
+.assigned {
+  background-color: #2563eb;
+}

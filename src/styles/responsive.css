@@ -1,0 +1,52 @@
+/* GLOBAL RESPONSIVE RULES */
+@media (max-width: 1024px) {
+  .admin-stats,
+  .mechanic-stats,
+  .report-stats {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  /* SIDEBARS */
+  .admin-sidebar,
+  .mechanic-sidebar {
+    width: 100%;
+    position: relative;
+  }
+
+  .admin-dashboard,
+  .mechanic-dashboard {
+    flex-direction: column;
+  }
+
+  /* FORMS */
+  .form-row,
+  .grid {
+    flex-direction: column;
+  }
+
+  /* TABLES */
+  table {
+    font-size: 12px;
+  }
+
+  /* CARDS */
+  .admin-stat-card,
+  .mechanic-stat-card,
+  .report-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: 26px; }
+  h2 { font-size: 22px; }
+  button {
+    width: 100%;
+  }
+}

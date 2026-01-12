@@ -1,0 +1,100 @@
+/* PAGE */
+.inventory-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.inventory-card {
+  max-width: 1000px;
+  margin: auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+.inventory-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.inventory-logo img {
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.inventory-logo h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #1e293b;
+}
+
+/* HEADER */
+.inventory-card h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.inventory-card p {
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+/* TABLE */
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inventory-table th,
+.inventory-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.inventory-table th {
+  background-color: #f1f5f9;
+}
+
+/* STOCK STATUS */
+.stock {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.in-stock {
+  background-color: #16a34a;
+}
+
+.low-stock {
+  background-color: #f59e0b;
+}
+
+.out-stock {
+  background-color: #dc2626;
+}
+
+/* ACTION BUTTON */
+.request-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.request-btn:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}

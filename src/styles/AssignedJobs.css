@@ -1,0 +1,95 @@
+/* PAGE */
+.assigned-jobs-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.assigned-jobs-card {
+  max-width: 1100px;
+  margin: auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+.assigned-jobs-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.assigned-jobs-logo img {
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.assigned-jobs-logo h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #1e293b;
+}
+
+/* HEADER */
+.assigned-jobs-card h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.assigned-jobs-card p {
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* TABLE */
+.assigned-jobs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.assigned-jobs-table th,
+.assigned-jobs-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.assigned-jobs-table th {
+  background-color: #f1f5f9;
+}
+
+/* STATUS */
+.job-status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.assigned {
+  background-color: #2563eb;
+}
+
+.inprogress {
+  background-color: #f59e0b;
+}
+
+.completed {
+  background-color: #16a34a;
+}
+
+/* ACTION */
+.open-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

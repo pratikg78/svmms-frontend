@@ -1,0 +1,138 @@
+/* GENERAL */
+.home {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+}
+
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #2563eb;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+/* BUTTONS */
+.nav-btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #1e40af;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #0f172a;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #475569;
+  margin-top: 20px;
+}
+
+.hero-btn-primary {
+  background-color: #2563eb;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.hero-btn-primary:hover {
+  background-color: #1e40af;
+}
+
+.hero-btn-secondary {
+  background-color: #e5e7eb;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  padding: 70px 60px;
+}
+
+.section.light {
+  background-color: white;
+}
+
+.section.gray {
+  background-color: #f1f5f9;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+.section p {
+  text-align: center;
+  color: #475569;
+  max-width: 700px;
+  margin: 10px auto 40px;
+}
+
+/* CARDS */
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 240px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e293b;
+  color: white;
+}

@@ -1,0 +1,149 @@
+/* PAGE */
+.jobcard-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.jobcard-card {
+  max-width: 1000px;
+  margin: auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+.jobcard-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.jobcard-logo img {
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.jobcard-logo h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #1e293b;
+}
+
+/* HEADER */
+.jobcard-card h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.jobcard-card p {
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* SECTIONS */
+.section {
+  margin-bottom: 35px;
+}
+
+.section h4 {
+  margin-bottom: 15px;
+  color: #0f172a;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 6px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 25px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-size: 14px;
+}
+
+.form-group select {
+  padding: 13px 14px;   /* 🔥 slightly less padding */
+  height: 48px;         /* 🔥 force same height as inputs */
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* TABLE */
+.job-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.job-table th,
+.job-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.job-table th {
+  background-color: #f1f5f9;
+}
+
+/* ACTIONS */
+.jobcard-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 30px;   /* 🔥 spacing from content above */
+}
+
+.save-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.complete-btn {
+  background-color: #16a34a;
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.form-group input:disabled {
+  background-color: #e5e7eb;
+  color: #475569;
+  cursor: not-allowed;
+}

@@ -1,0 +1,107 @@
+/* PAGE BACKGROUND */
+.service-history-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+  padding: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.service-history-card {
+  max-width: 1000px;
+  margin: auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+.service-history-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.service-history-logo img {
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.service-history-logo h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #1e293b;
+}
+
+/* HEADER */
+.service-history-card h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.service-history-card p {
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* TABLE */
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.history-table th {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* STATUS BADGES */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  display: inline-block;
+}
+
+.status.completed {
+  background-color: #16a34a;
+}
+
+.status.pending {
+  background-color: #f59e0b;
+}
+
+.status.inprogress {
+  background-color: #2563eb;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.view-btn {
+  background-color: #e0e7ff;
+}
+
+.invoice-btn {
+  background-color: #dcfce7;
+}

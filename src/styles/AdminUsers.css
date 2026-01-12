@@ -1,0 +1,99 @@
+.admin-users-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.admin-users-card {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+.admin-users-card h2 {
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.admin-users-card p {
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+/* TABS */
+.user-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.user-tab {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #e5e7eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.user-tab.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* TABLE */
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.users-table th {
+  background-color: #f1f5f9;
+}
+
+/* STATUS */
+.user-status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.active-status {
+  background-color: #16a34a;
+}
+
+.blocked-status {
+  background-color: #dc2626;
+}
+
+/* ACTION BUTTON */
+.action-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.disable-btn {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.enable-btn {
+  background-color: #16a34a;
+  color: white;
+}
+

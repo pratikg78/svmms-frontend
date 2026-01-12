@@ -1,0 +1,119 @@
+.my-vehicles {
+  padding: 40px;
+}
+
+.my-vehicles-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.my-vehicles-header h2 {
+  font-size: 26px;
+  color: #0f172a;
+}
+
+.add-vehicle-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.add-vehicle-btn:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* VEHICLE GRID */
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* VEHICLE CARD */
+.vehicle-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* STATUS BADGE */
+.status-badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.status-active {
+  background-color: #16a34a;
+}
+
+.status-service {
+  background-color: #f59e0b;
+}
+
+/* CARD CONTENT */
+.vehicle-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.vehicle-info {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+/* ACTION BUTTONS */
+.vehicle-actions {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+}
+
+.vehicle-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.3s;
+}
+
+.view-btn {
+  background-color: #e0e7ff;
+}
+
+.view-btn:hover {
+  background-color: #c7d2fe;
+}
+
+.edit-btn {
+  background-color: #fef3c7;
+}
+
+.edit-btn:hover {
+  background-color: #fde68a;
+}
